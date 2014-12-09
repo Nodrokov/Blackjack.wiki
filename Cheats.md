@@ -1,1 +1,1 @@
-To access the hidden cheat menu, or "1337h4x0r m3nu," as it is called in-game, when the game asks whether you want to hit or stay, type in "31337" and press return.  Alternatively, type in "42" to instantly win the round.
+To access the hidden cheat menu, when the game asks whether you want to hit or stay, type in "31337" and press return.  Alternatively, type in "42" to instantly win the round.
